@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Calculadora — Horizonte",
+      "hasCanvas": false,
+      "bodyTextLen": 455,
+      "bodyTextHash": "ceb5b37f0eaf1200e54379cf14d1a43165133e3e5a2f8feaa564f7141c6e05e0",
+      "bodyTextPrefix": "Horizonte Calcular Planos Entrar APORTES E METAS Quanto guardar ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Calculadora — Horizonte",
+      "hasCanvas": false,
+      "bodyTextLen": 455,
+      "bodyTextHash": "ceb5b37f0eaf1200e54379cf14d1a43165133e3e5a2f8feaa564f7141c6e05e0",
+      "bodyTextPrefix": "Horizonte Calcular Planos Entrar APORTES E METAS Quanto guardar ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}

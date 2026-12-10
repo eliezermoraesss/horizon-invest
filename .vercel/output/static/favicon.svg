@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Horizonte">
+  <rect width="32" height="32" rx="7" fill="#1C2430"/>
+  <rect x="7.5" y="7" width="3.6" height="18" rx="0.4" fill="#F3EEE6"/>
+  <rect x="20.9" y="7" width="3.6" height="18" rx="0.4" fill="#F3EEE6"/>
+  <rect x="7.5" y="14.7" width="17" height="2.7" fill="#8D6840"/>
+</svg>
