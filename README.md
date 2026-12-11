@@ -159,3 +159,4 @@ npm run build
 ## Autor
 
 Desenvolvido por **Eliezer Moraes Silva** como projeto de portfólio profissional, reunindo desenvolvimento full-stack, modelagem de regras financeiras, autenticação, persistência de dados, testes automatizados e deploy contínuo.
+
